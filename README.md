@@ -1,5 +1,7 @@
 # Flashcards
 
+[![Tests](https://github.com/vladsu-dev/flashcards/actions/workflows/tests.yml/badge.svg)](https://github.com/vladsu-dev/flashcards/actions/workflows/tests.yml)
+
 Консольное приложение для заучивания определений. Пользователь сам создаёт карточки «термин → определение», тренируется, а программа считает ошибки и показывает самые трудные карточки.
 
 ## Возможности
@@ -81,3 +83,7 @@ python -m unittest discover -s tests -v
 - тестировать консольное приложение через подпроцесс.
 
 Проект выполнен в рамках курса **Python Developer** на [Hyperskill](https://hyperskill.org/).
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Vladislav Subarev.
